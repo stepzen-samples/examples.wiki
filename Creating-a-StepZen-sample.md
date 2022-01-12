@@ -1,3 +1,5 @@
+If you are external to StepZen, you must first create a [sample suggestion issue](https://github.com/stepzen-dev/stepzen-samples/blob/main/.github/ISSUE_TEMPLATE/sample-suggestion-template-.md) in the repository. You must then have it approved and assigned to you by a maintainer. 
+
 Each StepZen sample must:
 
 - [ ] feature StepZen in some prominent way
