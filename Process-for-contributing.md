@@ -1,4 +1,4 @@
-If you are a contributor external to StepZen, please start by forking the repository.
+If you are a contributor external to StepZen, please start by forking the repository. These instructions also assume that you have created and been assigned a [sample suggestion issue](https://github.com/stepzen-dev/stepzen-samples/blob/main/.github/ISSUE_TEMPLATE/sample-suggestion-template-.md).
 
 Then, the process is: 
 
